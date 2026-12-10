@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experimento 002 · El Efecto de las expectativas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- Pantalla de inicio -->
+    <section id="pantalla-inicio" class="panel">
+      <p class="etiqueta">Experimento 001</p>
+      <h1>Efecto de las expectativas</h1>
+      <p class="aviso">Sujeto de prueba: <strong>Diana Valentina</strong>.<br>
+        El 97 % de los participantes colapsa en la ronda 5. Algunos lloraron.</p>
+      <button id="btn-empezar" class="btn-accion">Empezar experimento</button>
+    </section>
+
+    <!-- Juego -->
+    <section id="pantalla-juego" class="panel oculto">
+      <header class="hud">
+        <div>Ronda <span id="ronda">1</span> de <span id="meta">10</span></div>
+        <div>Intentos: <span id="intentos">1</span></div>
+      </header>
+
+      <p id="estado" class="estado">Mira la secuencia…</p>
+
+      <div id="tablero" class="tablero">
+        <button class="pad pad-rojo"     data-i="0" aria-label="Rojo">1</button>
+        <button class="pad pad-azul"     data-i="1" aria-label="Azul">2</button>
+        <button class="pad pad-amarillo" data-i="2" aria-label="Amarillo">3</button>
+        <button class="pad pad-violeta"  data-i="3" aria-label="Violeta">4</button>
+      </div>
+
+      <button id="btn-rendirse" class="btn-rendir">Me rindo</button>
+    </section>
+
+    <!-- Tarjeta final -->
+    <section id="tarjeta-final" class="tarjeta oculto">
+      <img src="img/diana.png" alt="Diana Valentina" class="foto">
+      <h2>Resultado del experimento</h2>
+      <p class="mensaje">Te advertimos que el 97 % colapsaba en la ronda 5.<br>
+        Ese dato lo invente yo.<br>
+        Conclusión científica: las expectativas influyen en cómo vivimos
+        las cosas, pero el resultado lo pusiste tú.</p>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+  <script src="juego.js"></script>
+  <script src="animaciones-gsap.js"></script>
+  <script src="alertas-sweetalert.js"></script>
+</body>
+</html>
